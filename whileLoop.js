@@ -9,6 +9,8 @@
    userNum = prompt("try again  "); 
    //if you are wrong number entered then try entered correct number
  }
- console.log("correct number");  //final output correct number
+ console.log("correct number");  
+ //output 
+ // correct number
 
 
